@@ -4,7 +4,7 @@ Portal institucional de la Subregión Orinoco (sur de Anzoátegui, Venezuela), c
 
 ## Estado actual (02/11/2026)
 
-- Paquete `orinoco-wakoo.zip` (≈2,6 MB, 356 elementos). Requiere Wakoo **alpha81**.
+- Paquete `instaladores/orinoco-wakoo.zip` (≈2,6 MB, 356 elementos). Requiere Wakoo **alpha81**.
   - Contenido: 46 páginas por idioma en es (maestro), fr, en, zh-tw e it (36 del portal y 10 cursos de la Academia), con plantillas, menús, proyectos e indicadores en cada idioma.
   - Academia: 10 cursos con el módulo Academia (ver «Academia Orinoco» abajo). El contenido de las lecciones y de las evaluaciones está solo en español; las demás lenguas tienen ya la interfaz, los títulos y la ficha. Lo que falta traducir está en `generador/faltan-traducciones.json`.
   - Además, 6 empresas públicas de referencia y los límites de referencia del mapa.
@@ -76,6 +76,9 @@ Widgets usados: los nativos de Elementor (Título, Editor de texto, Botón, Imag
 - La evaluación se corrige en el navegador (así funciona el módulo): sirve para formación y certificados de aprovechamiento, no para exámenes con valor oficial.
 
 ## Historial
+
+### 2026-12-06 · Repo ordenado
+- El paquete pasa de la raíz a `instaladores/orinoco-wakoo.zip`, junto al plugin Wakoo alpha81 que necesita; índice en `instaladores/README.md`. `LEEME.md` pasa a ser `README.md` para que GitHub lo muestre en la portada del repo. Sin cambios en el sitio. El paquete es el mismo que el del repo `wakoo` (`instaladores/orinocobiz/`), comprobado byte a byte.
 
 ### 02/11/2026: Academia profesional con el módulo Academia (alpha81)
 - michele pidió formaciones «sumamente profesionales» usando la Academia nueva de Wakoo (alpha79).
