@@ -77,6 +77,9 @@ Widgets usados: los nativos de Elementor (Título, Editor de texto, Botón, Imag
 
 ## Historial
 
+### 2026-12-17 · Índice y respaldo
+- Se añade `INDICE.md` (carpetas, versión vigente, instaladores y ramas pendientes) como parte de la organización de la cuenta de GitHub. Antes se hizo un respaldo completo de este repositorio (todas las ramas, `git bundle` verificado) en Google Drive, carpeta «Respaldo GitHub». Sin cambios en el código.
+
 ### 2026-12-06 · Repo ordenado
 - El paquete pasa de la raíz a `instaladores/orinoco-wakoo.zip`, junto al plugin Wakoo alpha81 que necesita; índice en `instaladores/README.md`. `LEEME.md` pasa a ser `README.md` para que GitHub lo muestre en la portada del repo. Sin cambios en el sitio. El paquete es el mismo que el del repo `wakoo` (`instaladores/orinocobiz/`), comprobado byte a byte.
 
