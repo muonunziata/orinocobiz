@@ -77,6 +77,11 @@ Widgets usados: los nativos de Elementor (Título, Editor de texto, Botón, Imag
 
 ## Historial
 
+### 2026-12-24 · Wakoo alpha163 en los instaladores
+- **Pedido:** muo pidió tener en los instaladores la última versión de cada plugin.
+- **Hecho:** `instaladores/wakoo-1.0.0-alpha163.zip` sustituye a la alpha81, que pasa a `instaladores/old/`. El paquete del portal no cambia.
+- **Probado:** el zip es idéntico al de `instaladores/wakoo/` del repo `wakoo`. El portal no se volvió a importar con esta versión.
+
 ### 2026-12-17 · Índice y respaldo
 - Se añade `INDICE.md` (carpetas, versión vigente, instaladores y ramas pendientes) como parte de la organización de la cuenta de GitHub. Antes se hizo un respaldo completo de este repositorio (todas las ramas, `git bundle` verificado) en Google Drive, carpeta «Respaldo GitHub». Sin cambios en el código.
 
