@@ -12,7 +12,7 @@ Portal institucional de la Subregión Orinoco (sur de Anzoátegui), hecho a part
 
 ## Instalar
 
-1. WordPress + Elementor (gratis) + Wakoo **alpha81 o superior** (`instaladores/wakoo-1.0.0-alpha81.zip`).
+1. WordPress + Elementor (gratis) + Wakoo **alpha81 o superior** (aquí va la última: `instaladores/wakoo-1.0.0-alpha163.zip`).
 2. Wakoo → Exportar / importar → subir `instaladores/orinoco-wakoo.zip`.
 3. Ajustes → Lectura ya queda con «Inicio» como portada. Revisa Wakoo → Territorio (estados, requisitos y emisor de certificados).
 

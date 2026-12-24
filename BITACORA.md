@@ -77,6 +77,11 @@ Widgets usados: los nativos de Elementor (Título, Editor de texto, Botón, Imag
 
 ## Historial
 
+### 2026-12-24 · Wakoo alpha163 en los instaladores
+- **Pedido:** muo pidió tener en los instaladores la última versión de cada plugin.
+- **Hecho:** `instaladores/wakoo-1.0.0-alpha163.zip` sustituye a la alpha81, que pasa a `instaladores/old/`. El paquete del portal no cambia.
+- **Probado:** el zip es idéntico al de `instaladores/wakoo/` del repo `wakoo`. El portal no se volvió a importar con esta versión.
+
 ### 2026-12-06 · Repo ordenado
 - El paquete pasa de la raíz a `instaladores/orinoco-wakoo.zip`, junto al plugin Wakoo alpha81 que necesita; índice en `instaladores/README.md`. `LEEME.md` pasa a ser `README.md` para que GitHub lo muestre en la portada del repo. Sin cambios en el sitio. El paquete es el mismo que el del repo `wakoo` (`instaladores/orinocobiz/`), comprobado byte a byte.
 
