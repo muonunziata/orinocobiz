@@ -5,7 +5,7 @@ Portal institucional de la Subregión Orinoco hecho con Elementor (gratis) + Wak
 | Dato | Valor |
 |---|---|
 | Paquete del sitio | [`instaladores/orinoco-wakoo.zip`](instaladores/) |
-| Plugin necesario | Wakoo alpha81 o superior ([`instaladores/`](instaladores/)) |
+| Plugin necesario | Wakoo alpha81 o superior; en [`instaladores/`](instaladores/) va la alpha163 y la alpha81 en `old/` |
 | Último cambio | 06-dic-2026 · repo ordenado e índice de instaladores |
 
 ## Carpetas y archivos
